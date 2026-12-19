@@ -218,16 +218,9 @@
                                 &kp LALT &kp SPACE &kp M          &kp T  &kp B                      
             >;
         };
-
-        Reset {
-            display-name = "Reset";
-            bindings = <
-                &trans &none &none &none &none &none                &none &none &none &none &none &trans      
-                &trans &none &none &none &none &none                &none &none &none &none &none &trans   
-                &trans &none &none &none &none &none                &none &none &none &none &none &trans
-                            &none &none &bootloader          &bootloader &none                
-            >;
-        };
+        
+        #include "keymap/6_player.keymap"
+        #include "keymap/7_reset.keymap"
     };
 };
 
