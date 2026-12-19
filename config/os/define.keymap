@@ -4,6 +4,7 @@
 #define NUMBER 3
 #define EXTRA 4
 #define UBER 5
-#define PLAYER 6
+#define MOUSE 6
+#define PLAYER 7
 
 #define PP C_PLAY_PAUSE
