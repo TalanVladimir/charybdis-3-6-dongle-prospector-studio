@@ -1,279 +1,270 @@
 layout: {zmk_keyboard: charybdis, layout_name: charybdis_6col_layout}
 layers:
-  Base:
-  - {t: ESCAPE, h: Function}
-  - Q
-  - W
-  - E
-  - R
-  - T
-  - Y
-  - U
-  - I
-  - O
-  - P
-  - '['
-  - TAB
-  - {t: A, h: LGUI}
-  - {t: S, h: LALT}
-  - {t: D, h: LSHFT}
-  - {t: F, h: LCTRL}
-  - G
-  - H
-  - {t: J, h: RCTRL}
-  - {t: K, h: RSHFT}
-  - {t: L, h: RALT}
-  - {t: ;, h: LGUI}
-  - ''''
-  - LSHFT
-  - Z
-  - {t: X, h: Ctl+ X}
-  - {t: C, h: Ctl+ C}
-  - V
-  - {t: B, h: Ctl+ V}
-  - N
-  - M
-  - ','
-  - .
-  - /
-  - ']'
-  - LCTRL
-  - Symbol
-  - {t: RET, h: LGUI}
-  - {t: SPACE, h: Number}
-  - BSPC
-  Mouse:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - LGUI
-  - LALT
-  - LSHFT
-  - LCTRL
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&mkp MB1'
-  - '&mkp MB2'
-  - '&mkp MB3'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Number
-  - Symbol
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&mkp MB1'
-  - '&mkp MB2'
-  - '&mkp MB3'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  Symbol:
-  - {t: ▽, type: trans}
-  - ''
-  - ''
-  - '{'
-  - '}'
-  - '|'
+  BASE: [TAB, Q, W, E, R, T, Y, U, I, O, P, BSPC, LCTRL, A, S, D, F, G, H, J, K, L, ;, '''', LSHFT, Z, X, C, V, B, N, M, ',', ., /, DEL, LALT, LOWER, SPACE, ENTER,
+    RAISE]
+  LOWER:
   - '`'
-  - '~'
-  - <
-  - '>'
-  - \
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - ''
-  - ''
-  - (
-  - )
-  - ':'
-  - +
-  - '-'
-  - /
-  - '*'
-  - ''''
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - ''
-  - ''
-  - '['
-  - ']'
-  - '?'
-  - '&'
-  - '='
-  - _
-  - .
-  - '"'
-  - {t: ▽, type: trans}
-  - ''
-  - {type: held}
-  - {t: ▽, type: trans}
-  - ''
-  - ''
-  Number:
-  - {t: ▽, type: trans}
-  - ''
-  - '7'
-  - '8'
-  - '9'
-  - ''
-  - ''
-  - PG UP
-  - UP
-  - PG DN
-  - ''
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - LGUI
-  - {t: '4', h: LALT}
-  - {t: '5', h: LSHFT}
-  - {t: '6', h: LCTRL}
-  - ''
-  - ''
-  - {t: LEFT, h: RCTRL}
-  - {t: DOWN, h: RSHFT}
-  - {t: RIGHT, h: RALT}
-  - RGUI
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - ''
-  - '1'
-  - '2'
-  - '3'
-  - Ctl+ -
-  - Ctl+ =
-  - HOME
-  - {t: ▽, type: trans}
-  - END
-  - ''
-  - {t: ▽, type: trans}
-  - .
-  - '0'
-  - SPACE
-  - {type: held}
-  - ''
-  Function:
-  - {type: held}
-  - Ctl+Alt+ DEL
-  - F7
-  - F8
-  - F9
-  - F10
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - ''
-  - F4
-  - F5
-  - F6
-  - F11
-  - ''
-  - LCTRL
-  - LSHFT
-  - LALT
-  - LGUI
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - ''
-  - F1
-  - F2
-  - F3
-  - DEV TOOLS
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: ▽, type: trans}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  Game:
-  - ESCAPE
-  - ESCAPE
-  - Q
-  - W
-  - E
-  - R
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - LCTRL
-  - A
-  - S
-  - D
-  - F
-  - ''
-  - '&mkp MB1'
-  - '&mkp MB2'
-  - '&mkp MB3'
-  - ''
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - LSHIFT
-  - Z
-  - X
-  - C
-  - V
   - '1'
   - '2'
   - '3'
   - '4'
   - '5'
-  - {t: ▽, type: trans}
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - BSPC
+  - LCTRL
+  - NUMBER
+  - '&tab_prev'
+  - '&tab_next'
+  - EXTRA
+  - VIEW
+  - INS
+  - '-'
+  - '='
+  - '['
+  - ']'
+  - \
+  - LSHFT
+  - '&msc SCRL_LEFT'
+  - '&msc SCRL_DOWN'
+  - '&msc SCRL_UP'
+  - '&msc SCRL_RIGHT'
+  - {t: PLAY PAUSE, h: PLAYER}
+  - ''
+  - LEFT
+  - DOWN
+  - UP
+  - RIGHT
+  - DEL
   - LALT
+  - {t: LOWER, type: held}
   - SPACE
-  - M
-  - T
-  - B
-  PLAYER: ['', '', '', LEFT, RIGHT, '', '', '', '', '', '', '', '', '', '', PREV, NEXT, '', '', '', '', '', '', '', '', '', '', VOL DN, VOL UP, '', '', '', '', '',
+  - ENTER
+  - RALT
+  RAISE:
+  - '~'
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - '&'
+  - '*'
+  - (
+  - )
+  - BSPC
+  - LCTRL
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - _
+  - +
+  - '{'
+  - '}'
+  - '|'
+  - LSHFT
+  - F7
+  - F8
+  - F9
+  - F10
+  - F11
+  - DEV TOOLS
+  - HOME
+  - PAGE DOWN
+  - PAGE UP
+  - END
+  - DEL
+  - LALT
+  - RALT
+  - SPACE
+  - ENTER
+  - {t: RAISE, type: held}
+  NUMBER:
+  - KP NLCK
+  - KP DIVIDE
+  - KP 7
+  - KP 8
+  - KP 9
+  - KP MULTIPLY
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - BSPC
+  - LCTRL
+  - {type: held}
+  - KP 4
+  - KP 5
+  - KP 6
+  - KP MINUS
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - LALT
+  - ''
+  - KP 1
+  - KP 2
+  - KP 3
+  - KP PLUS
+  - ''
+  - LEFT
+  - DOWN
+  - UP
+  - RIGHT
+  - DEL
+  - KP 0
+  - {t: KP DOT, type: held}
+  - SPACE
+  - ENTER
+  - ''
+  EXTRA:
+  - {t: BT, h: '0'}
+  - BRI UP
+  - CAPS
+  - SLCK
+  - OUT TOG
+  - PSCRN
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: BT, h: '1'}
+  - '&lng_eng'
+  - '&lng_lt'
+  - '&lng_ru'
+  - {type: held}
+  - OUT BLE
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: BT, h: '2'}
+  - BRI DN
+  - AC HOME
+  - AL MAIL
+  - OUT TOG
+  - OUT USB
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4', type: held}
+  - {t: BT, h: '5'}
+  - ''
+  - ''
+  VIEW:
+  - ''
+  - F13
+  - F14
+  - F15
+  - F16
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - F17
+  - F18
+  - F19
+  - F20
+  - {type: held}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - F21
+  - F22
+  - F23
+  - F24
+  - '&log_off'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  - ''
+  - ''
+  PLAYER:
+  - ''
+  - ''
+  - ''
+  - LEFT
+  - RIGHT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - PREV
+  - NEXT
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - VOL DN
+  - VOL UP
+  - {type: held}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  - ''
+  - ''
+  MOUSE: ['', '', '', LEFT, RIGHT, '', '', '', '', '', '', '', '', '', '', PREV, NEXT, '', '', '', '', '', '', '', '', '', '', VOL DN, VOL UP, '', '', '', '', '',
     '', '', '', '', '', '', '']
   RESET: ['', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '',
     BOOT LDR, BOOT LDR, '']
 combos:
-- p: [20, 24]
-  k: {t: RESET, h: toggle}
-- p: [25, 29]
-  k: {t: RESET, h: toggle}
-- p: [32, 33]
-  k: BOOT LDR
-- p: [7, 8]
-  k: {t: Base, h: toggle}
-- p: [27, 28]
-  k: {t: Function, h: sticky}
-- p: [5, 9]
-  k: {t: Game, h: toggle}
 - p: [1, 2]
-  k: ESCAPE
-- p: [2, 3]
-  k: TAB
-- p: [11, 12]
-  k: Ctl+ BACK SPACE
-- p: [0, 4]
-  k: ZMK Studio
+  k: ESC
+  l: [BASE, LOWER, RAISE, NUMBER, EXTRA, VIEW, PLAYER, MOUSE, RESET]
+- p: [9, 10]
+  k: ESC
+  l: [BASE, LOWER, RAISE, NUMBER, EXTRA, VIEW, PLAYER, MOUSE, RESET]
+- p: [24, 29]
+  k: BT CLR
+  l: [EXTRA]
