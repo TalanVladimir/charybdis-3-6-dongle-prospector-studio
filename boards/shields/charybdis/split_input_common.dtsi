@@ -7,8 +7,9 @@
 #define NUMBER 3
 #define EXTRA 4
 #define UBER 5
-#define MOUSE 6
-#define PLAYER 7
+#define PLAYER 6
+#define MOUSE 7
+#define RESET 8
 
 / {
     split_inputs {
@@ -37,7 +38,7 @@
         };
 
         move {
-            layers = <DEF MOUSE>;
+            layers = <BASE MOUSE>;
             input-processors = <&auto_mouse_layer MOUSE 1000>;
         };
     };

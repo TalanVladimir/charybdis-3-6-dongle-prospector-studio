@@ -17,7 +17,7 @@
     status = "okay";
     
     move {
-        layers = <DEF MOUSE>;
+        layers = <BASE MOUSE>;
         input-processors = <&auto_mouse_layer MOUSE 1000>;
     };
 };

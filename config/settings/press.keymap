@@ -1,13 +1,13 @@
 // PRESS OPTIONS
 &mt {
     tapping-term-ms = <200>;
-    quick_tap_ms = <0>;
+    quick-tap-ms = <0>;
     flavor = "tap-preferred";
 };
 
 &lt {
     tapping-term-ms = <200>;
-    quick_tap_ms = <0>;
+    quick-tap-ms = <0>;
     flavor = "tap-preferred";
 };
 
