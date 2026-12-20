@@ -1,49 +1,56 @@
 #include <dt-bindings/zmk/input_transform.h>
 #include <input/processors.dtsi>
 
-#define DEF 0
-#define MOUSE 1
-#define SYM 2
-#define NUM 3
-#define FN 4
-#define GENSHIN 5 
+#define BASE 0
+#define LOWER 1
+#define RAISE 2
+#define NUMBER 3
+#define EXTRA 4
+#define UBER 5
+#define PLAYER 6
+#define MOUSE 7
+#define RESET 8
 
 / {
-  split_inputs {
-    #address-cells = <1>;
-    #size-cells = <0>;
+    split_inputs {
+        #address-cells = <1>;
+        #size-cells = <0>;
 
-    trackball_split: trackball_split@0 {
-      compatible = "zmk,input-split";
-      reg = <0>;
-    };
-  };
-
-  trackball_listener: trackball_listener {
-    compatible = "zmk,input-listener";
-    status = "disabled";
-    device = <&trackball_split>;
-
-    snipe {
-      layers = <NUM>;
-      input-processors = <&zip_xy_scaler 1 3>;
+        trackball_split: trackball_split@0 {
+            compatible = "zmk,input-split";
+            reg = <0>;
+        };
     };
 
-    scroll {
-      layers = <FN>;
-      input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>, <&zip_xy_scaler 1 3>, <&zip_xy_to_scroll_mapper>;
+    trackball_listener: trackball_listener {
+        compatible = "zmk,input-listener";
+        status = "disabled";
+        device = <&trackball_split>;
+
+        snipe {
+            layers = <LOWER>;
+            input-processors = <&zip_xy_scaler 1 3>;
+        };
+
+        scroll {
+            layers = <RAISE>;
+            input-processors = <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>, <&zip_xy_scaler 1 3>, <&zip_xy_to_scroll_mapper>;
+        };
+
+        move {
+            layers = <BASE MOUSE>;
+            input-processors = <&auto_mouse_layer MOUSE 1000>;
+        };
     };
 
-    move {
-      layers = <DEF MOUSE>;
-      input-processors = <&auto_mouse_layer MOUSE 1000>;
+    auto_mouse_layer: auto_mouse_layer {
+        compatible = "zmk,input-processor-temp-layer";
+        #input-processor-cells = <2>;
+        require-prior-idle-ms = <500>;
+        /* Keep Mouse layer while using its modifiers and buttons:
+         * 13-16 = GUI ALT SHIFT CTRL, 19-21 = J K L (MB1-3),
+         * 36-38 = left thumbs (MB1-3). Any other key exits Mouse.
+         */
+        excluded-positions = <13 14 15 16 19 20 21 36 37 38>;
     };
-  };
-
-  auto_mouse_layer: auto_mouse_layer {
-    compatible = "zmk,input-processor-temp-layer";
-    #input-processor-cells = <2>;
-    require-prior-idle-ms = <500>;
-    #excluded-positions = <30 31 32 16 17 18 10 11 12 13 22 23>;
-  };
 };
