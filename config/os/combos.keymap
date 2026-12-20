@@ -1,7 +1,40 @@
-COMBO_ALL(esc_one_two, &kp ESC, 1 2)
-COMBO_ALL(esc_null_one, &kp ESC, 9 10)
+#define COMBO(NAME, BINDINGS, KEYPOS, LAYERS) \
+    combo_##NAME { \
+        timeout-ms = <50>; \
+        bindings = <BINDINGS>; \
+        key-positions = <KEYPOS>; \
+        layers = <LAYERS>; \
+    };
 
-COMBO(bt_clr, &bt BT_CLR, 24 29, 4)
+#define COMBO_ALL(NAME, BINDINGS, KEYPOS) \
+    combo_##NAME { \
+        timeout-ms = <50>; \
+        bindings = <BINDINGS>; \
+        key-positions = <KEYPOS>; \
+        layers = <0 1 2 3 4 5 6 7 8>; \
+    };
+
+
+COMBO_ALL(combo_esc_one_two, &kp ESC, 1 2)
+COMBO_ALL(combo_esc_null_one, &kp ESC, 9 10)
+
+COMBO(combo_bt_clr, &bt BT_CLR, 24 29, 4)
+
+combo_reset_layer_left {
+    key-positions = <0 5>;
+    bindings = <&to RESET>;
+};
+
+combo_reset_layer_right {
+    key-positions = <6 11>;
+    bindings = <&to RESET>;
+};
+
+combo_reset_central {
+    key-positions = <0 11>;
+    bindings = <&bootloader>;
+    require-prior-idle-ms = <2000>;
+}
 
 // BUTTON INDEXES
 // | 0  | 1  | 2  | 3  | 4  | 5  | ___ | 6  | 7  | 8  | 9  | 10 | 11 |
