@@ -268,3 +268,9 @@ combos:
 - p: [24, 29]
   k: BT CLR
   l: [EXTRA]
+- p: [0, 5]
+  k: {t: RESET, h: toggle}
+- p: [6, 11]
+  k: {t: RESET, h: toggle}
+- p: [0, 11]
+  k: BOOT LDR
